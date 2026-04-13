@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "orbigpu"
 version = "0.1.0"
 description = "Official Python SDK for OrbiGPU — unified API gateway for 100+ LLM models"
-readme = "../README.md"
+readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [{ name = "OrbiGPU" }]
